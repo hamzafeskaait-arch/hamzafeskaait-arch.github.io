@@ -67,6 +67,15 @@
   nav.links a:hover{color:var(--ink)}
   nav.links a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s}
   nav.links a:hover::after{transform:scaleX(1)}
+  .right{display:flex;align-items:center;gap:18px}
+  .cv-pill{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 14px;border:1px solid var(--ink);border-radius:999px;font-size:13px;font-weight:500;transition:background .25s,color .25s}
+  .cv-pill:hover{background:var(--ink);color:var(--paper)}
+  .btn:hover .arr.down,.cv-pill:hover .arr{transform:translateY(3px)}
+  .cv-pill .arr{transition:transform .25s}
+  .cv-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:28px}
+  .cv-btn{background:var(--accent);border-color:var(--accent);color:#fff}
+  .cv-btn:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+  .cv-meta{color:#8b887f}
   .status{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2)}
   .dot{width:7px;height:7px;border-radius:50%;background:#2fa86a;box-shadow:0 0 0 0 rgba(47,168,106,.5);animation:pulse 2.4s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,168,106,.45)}70%{box-shadow:0 0 0 8px rgba(47,168,106,0)}100%{box-shadow:0 0 0 0 rgba(47,168,106,0)}}
@@ -250,7 +259,10 @@
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
-    <div class="status"><span class="dot"></span>Open to new roles</div>
+    <div class="right">
+      <div class="status"><span class="dot"></span>Open to new roles</div>
+      <a class="cv-pill" href="Hamza_Ait_Feska_CV.pdf" download="Hamza_Ait_Feska_CV.pdf" aria-label="Download CV (PDF)">CV <span class="arr">↓</span></a>
+    </div>
   </div>
 </header>
 
@@ -265,6 +277,7 @@
           <p class="lede rv">Hamza Ait Feska — Unity/C# developer making VR for Meta Quest, mobile AR for Android &amp; iOS, and games shipped on Steam. Currently XR Software Developer at La&nbsp;Reserva&nbsp;Digital.</p>
           <div class="cta rv">
             <a class="btn solid" href="#work">See selected work <span class="arr">↗</span></a>
+            <a class="btn ghost" href="Hamza_Ait_Feska_CV.pdf" download="Hamza_Ait_Feska_CV.pdf">Download CV <span class="arr down">↓</span></a>
             <a class="btn ghost" href="mailto:hamzafeskaait@gmail.com">Get in touch</a>
           </div>
         </div>
@@ -592,6 +605,10 @@
     <span class="idx mono">04 — Contact</span>
     <h2 class="rv">Let's build<br>something <em>real</em>.</h2>
     <a class="mail rv" href="mailto:hamzafeskaait@gmail.com">hamzafeskaait@gmail.com <span>↗</span></a>
+    <div class="cv-row rv">
+      <a class="btn cv-btn" href="Hamza_Ait_Feska_CV.pdf" download="Hamza_Ait_Feska_CV.pdf">Download CV <span class="arr down">↓</span></a>
+      <span class="cv-meta mono">PDF · English · XR Developer</span>
+    </div>
 
     <div class="c-grid">
       <div><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/hamza-ait-feska-er-rais-/" target="_blank" rel="noopener">Hamza Ait Feska ↗</a></div>
